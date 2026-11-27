@@ -9,7 +9,7 @@ Built in the Electronic Devices Lab (2021) as a group project,
 Revisited and improved in 2026.
 
 ## Background
-This was my first analog circuit project. The circuit comes from a Circuit Digest reference design [https://circuitdigest.com/electronic-circuits/light-fence-circuit-diagram-with-alarm]. When we built it in 2021 it did not work at first. After a lot of troubleshooting it suddenly worked, but I never fully understood why, and the simulation never behaved properly either. Our instructor explained the whole circuit to me, and I remembered the project well.
+This was my first analog circuit project. The circuit comes from a Circuit Digest reference design: https://circuitdigest.com/electronic-circuits/light-fence-circuit-diagram-with-alarm. When we built it in 2021 it did not work at first. After a lot of troubleshooting it suddenly worked, but I never fully understood why, and the simulation never behaved properly either. Our instructor explained the whole circuit to me, and I remembered the project well.
 
 Five years later, I went back to it, spent over 5 hours working
 through each stage, and got the circuit working properly in a Proteus
@@ -19,8 +19,8 @@ make the design more robust and closer to the 741 datasheet limits.
 ## How the Circuit Works
 
 **1. Light sensing.** The LDR and a potentiometer form a voltage
-divider that feeds pin 2 (inverting input) of the 741. [The
-potentiometer sets the sensitivity.] When light hits the LDR its
+divider that feeds pin 2 (inverting input) of the 741. The
+potentiometer sets the sensitivity. When light hits the LDR its
 resistance is very low and pin 2 is pulled close to ground. When the
 beam is blocked, the LDR resistance rises and pin 2 goes up.
 
