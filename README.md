@@ -10,7 +10,7 @@ revisited and improved in 2026.
 
 ## Background
 This was my first analog circuit project. The circuit comes from a
-Circuit Digest reference design [(https://circuitdigest.com/electronic-circuits/light-fence-circuit-diagram-with-alarm)]. When we built it in 2021 it did
+Circuit Digest reference design [https://circuitdigest.com/electronic-circuits/light-fence-circuit-diagram-with-alarm]. When we built it in 2021 it did
 not work at first. After a lot of troubleshooting it suddenly worked,
 but I never fully understood why, and the simulation never behaved
 properly either. Our instructor explained the whole circuit to me,
