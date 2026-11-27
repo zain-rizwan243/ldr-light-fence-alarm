@@ -9,12 +9,7 @@ Built in the Electronic Devices Lab (2021) as a group project, and
 revisited and improved in 2026.
 
 ## Background
-This was my first analog circuit project. The circuit comes from a
-Circuit Digest reference design [https://circuitdigest.com/electronic-circuits/light-fence-circuit-diagram-with-alarm]. When we built it in 2021 it did
-not work at first. After a lot of troubleshooting it suddenly worked,
-but I never fully understood why, and the simulation never behaved
-properly either. Our instructor explained the whole circuit to me,
-and I remembered the project well.
+This was my first analog circuit project. The circuit comes from a Circuit Digest reference design [https://circuitdigest.com/electronic-circuits/light-fence-circuit-diagram-with-alarm]. When we built it in 2021 it did not work at first. After a lot of troubleshooting it suddenly worked, but I never fully understood why, and the simulation never behaved properly either. Our instructor explained the whole circuit to me, and I remembered the project well.
 
 Five years later, I went back to it, spent over 5 hours working
 through each stage, and got the circuit working properly in a Proteus
@@ -92,7 +87,10 @@ Note: the component numbers (R1, R2, ...) differ between the two
 diagrams, so this README describes components by value.
 
 ## Tools
-- Proteus (simulation)
+- Proteus (simulation file included in this repo)
+
+## Repository Contents
+- `LDR-Light-Fence.pdsprj` - Proteus simulation of the modified circuit
 
 ## Acknowledgements
 Thank you to Mr. Mushtaq, who taught us electronics and sparked my
