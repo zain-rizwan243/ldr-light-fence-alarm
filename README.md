@@ -74,6 +74,20 @@ nearly 0 V (pin 2), so the output goes high. With the beam blocked,
 pin 2 (about 6.72 V) is above pin 3, so the output goes low (about
 1.5 V).
 
+## PCB Layout
+After fixing and understanding the circuit, I designed a PCB layout for
+the modified version in KiCad 7.0.
+
+<img width="1165" height="558" alt="PCB" src="https://github.com/user-attachments/assets/2b1765d6-2da6-46aa-811d-227892f61138" />
+
+
+- Design tool: KiCad 7.0
+- Based on: the modified circuit with the 10 kΩ divider resistor and
+  the 15 kΩ resistor across the LDR
+- Board size: 74.1 mm x 24.8 mm
+- Layers: 1 (bottom copper only)
+- Status: designed only (not fabricated)
+
 ## Circuit Diagrams
 **Reference circuit (Circuit Digest)**
 <img width="763" height="420" alt="ED project circuit Diagram" src="https://github.com/user-attachments/assets/b2b55a97-120a-4fae-b505-f745a45a477c" />
@@ -88,9 +102,11 @@ diagrams, so this README describes components by value.
 
 ## Tools
 - Proteus (simulation file included in this repo)
+- KiCad 7.0 (PCB layout)
 
 ## Repository Contents
 - `LDR-Light-Fence.pdsprj` - Proteus simulation of the modified circuit
+- `LDR-Light-Fence.kicad_pro`, `LDR-Light-Fence.kicad_sch`, `LDR-Light-Fence.kicad_pcb` - KiCad 7.0 project (schematic and PCB layout)
 
 ## Acknowledgements
 Thank you to Mr. Mushtaq, who taught us electronics and sparked my
