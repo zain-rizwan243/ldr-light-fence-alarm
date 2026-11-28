@@ -107,6 +107,7 @@ diagrams, so this README describes components by value.
 ## Repository Contents
 - `LDR-Light-Fence.pdsprj` - Proteus simulation of the modified circuit
 - `LDR-Light-Fence.kicad_pro`, `LDR-Light-Fence.kicad_sch`, `LDR-Light-Fence.kicad_pcb` - KiCad 7.0 project (schematic and PCB layout)
+- `LDR-Light-Fence.pdf` - plot of the PCB layout
 
 ## Acknowledgements
 Thank you to Mr. Mushtaq, who taught us electronics and sparked my
