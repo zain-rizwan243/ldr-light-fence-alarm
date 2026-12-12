@@ -90,7 +90,8 @@ the modified version in KiCad 7.0.
 
 ## Circuit Diagrams
 **Reference circuit (Circuit Digest)**
-<img width="763" height="420" alt="ED project circuit Diagram" src="https://github.com/user-attachments/assets/b2b55a97-120a-4fae-b505-f745a45a477c" />
+<p align="center">
+<img width="80%" alt="ED project circuit Diagram" src="https://github.com/user-attachments/assets/b2b55a97-120a-4fae-b505-f745a45a477c" /></p>
 
 
 **My modified circuit (Proteus simulation)**
